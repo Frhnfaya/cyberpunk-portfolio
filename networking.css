@@ -1,0 +1,164 @@
+/* HEADER */
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #f5e400;
+    font-weight: bold;
+}
+
+body{
+      background-image: url("bg.png");
+}
+
+.top-nav a {
+    margin-left: 20px;
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.top-nav a.active,
+.top-nav a:hover {
+    color: #ff2f92;
+}
+
+/* HERO */
+.page-hero {
+    text-align: center;
+    padding: 80px 20px 40px;
+}
+
+.page-hero h1 {
+    font-size: 36px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.page-hero p {
+    max-width: 700px;
+    margin: auto;
+    color: #bbb;
+    font-size: 15px;
+}
+
+/* GRID */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+    padding: 60px;
+}
+
+/* CARD */
+.project-card {
+    background: rgba(0,0,0,0.6);
+    border: 1px solid rgba(245,228,0,0.4);
+    border-radius: 14px;
+    padding: 30px;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card.pink {
+    border-color: rgba(255,47,146,0.4);
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 30px rgba(245,228,0,0.15);
+}
+
+/* TAG */
+.tag {
+    display: inline-block;
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.tag.osint {
+    background: rgba(245,228,0,0.15);
+    color: #f5e400;
+}
+
+.tag.threat {
+    background: rgba(255,47,146,0.15);
+    color: #ff2f92;
+}
+
+/* CONTENT */
+.project-card h3 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.objective {
+    font-size: 14px;
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+/* TOOLS */
+.tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.tools span {
+    font-size: 11px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.08);
+    color: #ddd;
+}
+
+/* DOWNLOAD BUTTON */
+.download-btn {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #f5e400, #ff2f92);
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.download-btn:hover {
+    filter: brightness(1.1);
+}
+
+/* Glitch burst */
+.glitch-active {
+    animation: cyberGlitch 0.15s linear infinite;
+}
+
+@keyframes cyberGlitch {
+    0% { transform: translate(0); }
+    25% { transform: translate(-1px, 1px); }
+    50% { transform: translate(1px, -1px); }
+    75% { transform: translate(-1px, -1px); }
+    100% { transform: translate(0); }
+}
+
+/* Download feedback */
+.download-btn.downloading {
+    background: linear-gradient(90deg, #ff2f92, #f5e400);
+    color: #000;
+    cursor: wait;
+}
+
